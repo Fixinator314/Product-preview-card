@@ -1,0 +1,13 @@
+body {
+  background: hsl(225, 100%, 94%);
+  background-size: 1000px;
+  background-color: hsl(30, 38%, 92%);
+}
+.card {
+  display: flex;
+  justify-content: row;
+  align-items: center;
+  border: none;
+  width: 400px;
+  height: 500px;
+}
